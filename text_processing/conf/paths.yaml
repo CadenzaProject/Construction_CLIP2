@@ -1,0 +1,2 @@
+# Same working folder as signal_processing/conf/paths.yaml
+root_path: "/path/to/clip2_workdir"

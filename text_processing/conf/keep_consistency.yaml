@@ -1,0 +1,17 @@
+# Step 4: keep items with enough ratings
+data:
+  input_file: "output/metadata/CLIP2.samples.participant_filtered.csv"
+  discarded_file: "output/metadata/CLIP2.samples.participant_discarded.csv"
+
+filter:
+  min_valid_scores: 3
+  min_eval_scores: 3
+  min_train_scores: 1
+
+
+output:
+  final_data: "output/metadata/CLIP2.data.csv"
+  discarded_data: "output/metadata/CLIP2.data.discarded.csv"
+
+
+

@@ -1,0 +1,11 @@
+# Step 1: build the scoring prompt from each lyric transcription
+defaults:
+  - paths
+  - _self_
+
+path:
+  output_dir: output
+  ground_truth: ${root_path}/challenge_music/annotations/simplified_annotations/clip2_annotations.clean.json
+  ground_truth_check_dir: annotations
+  spellings_file: input/spelling_corrections
+  contractions_file: input/contractions.csv

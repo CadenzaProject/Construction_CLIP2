@@ -1,0 +1,22 @@
+# Step 3: remove participants with too many "xxx" (could not hear) answers
+data:
+  input_file: output/metadata/CLIP2.samples.csv
+
+filter:
+  severity: "No Loss"     # only no-loss items are used to judge a participant
+
+binomial:
+  # Expected rate of "xxx" answers on no-loss items: total_count_xxx / total_count
+  total_count: 13906
+  total_count_xxx: 976
+  threshold: 0.005        # flag a participant if p < threshold
+
+columns:
+  participant_id: "participant_id"
+  hl_severity: "HL_severity"
+  response: "response"
+
+output:
+  discard_participants: output/xxx_responses/discard_participant.csv
+  data_filtered: output/metadata/CLIP2.samples.participant_filtered.csv
+  data_discarded: output/metadata/CLIP2.samples.participant_discarded.csv

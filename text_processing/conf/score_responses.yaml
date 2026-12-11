@@ -1,0 +1,48 @@
+# Step 2: score the listening-test responses
+defaults:
+  - paths
+  - _self_
+
+path:
+  output_dir: output
+  prompts: ${path.output_dir}/annotations/clip2_annotations.clean.json   # from step 1
+  groups_dir: ${root_path}/prolific/metadata     # per-group metadata written by signal_processing step 7
+  beep: input/beep/beep-1.0
+  beep_extension: input/g2p/beep_extension
+  spellings_corrections: input/spelling_corrections
+  contractions: input/contractions.csv
+  alternative_words: input/alternative_words.csv
+  discarded_segments: input/discarded_segments.csv
+  metadata: metadata/CLIP2.samples.json          # a .csv copy is written next to it
+
+  # Prolific exports (not published: they contain participant IDs)
+  prolific:
+    - input/prolific/CAD3_CLIP2_G036_G398_20260616.csv
+    - input/prolific/CAD3_CLIP2_N35_clean.csv
+    - input/prolific/CLIP2_G399.csv
+  prolific_exclude: input/prolific/Prolific_id_discard.csv   # participants rejected on Prolific
+
+# CLIP2 only: 12 groups were re-run; responses to the old ID use the new group's scenes.
+# Leave empty ({}) for a new study.
+group_remap:
+  G030: G388
+  G054: G389
+  G177: G390
+  G188: G391
+  G203: G392
+  G223: G393
+  G244: G394
+  G276: G395
+  G301: G396
+  G331: G397
+  G384: G398
+  G387: G399
+
+# CLIP2 only: groups with fewer responses than this (all participants together) are dropped
+min_responses_per_group: 94
+
+group_column: Gcode
+filename_column: signalfilename
+response_column: feedbackBox
+participant_column: participant_id
+timestamp_column: timestamp
