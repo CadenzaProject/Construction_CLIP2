@@ -9,23 +9,23 @@ model works on mono audio: stereo files are averaged to one channel.
 
 | File | Purpose |
 |---|---|
-| `lyric_intelligibility_model.py` | Model: Whisper encoder, layer pooling and regression head |
-| `clip_dataset.py` | Dataset and dataloaders for the CLIP / CLIP2 data |
-| `train.py` | Training script |
-| `test.py` | Evaluation and inference script |
-| `conf/config.yaml` | Default configuration (Hydra) |
-| `trivial_baselines.py` | Mean, random and severity-mean reference predictors |
-| `slurm/run.sh`, `slurm/train_job.sh` | Scripts used to run the experiments on a SLURM cluster |
-| `pyproject.toml`, `uv.lock` | Python dependencies, with exact versions in the lock file |
+| `../../../Downloads/Construction_CLIP2/baseline/lyric_intelligibility_model.py` | Model: Whisper encoder, layer pooling and regression head |
+| `../../../Downloads/Construction_CLIP2/baseline/clip_dataset.py` | Dataset and dataloaders for the CLIP / CLIP2 data |
+| `../../../Downloads/Construction_CLIP2/baseline/train.py` | Training script |
+| `../../../Downloads/Construction_CLIP2/baseline/test.py` | Evaluation and inference script |
+| `../../../Downloads/Construction_CLIP2/baseline/conf/config.yaml` | Default configuration (Hydra) |
+| `../../../Downloads/Construction_CLIP2/baseline/trivial_baselines.py` | Mean, random and severity-mean reference predictors |
+| `../../../Downloads/Construction_CLIP2/baseline/slurm/run.sh`, `slurm/train_job.sh` | Scripts used to run the experiments on a SLURM cluster |
 
 ## Installation
 
-The environment is managed with [uv](https://docs.astral.sh/uv/) and needs Python 3.11.
+From the repository root, install the baseline environment with
+[uv](https://docs.astral.sh/uv/) (Python 3.11–3.13):
 
 ```bash
-cd baseline
-uv sync
+uv sync --group baseline
 source .venv/bin/activate
+cd baseline
 ```
 
 `soundfile` needs the `libsndfile` system library.
@@ -93,7 +93,7 @@ cd baseline
 bash slurm/run.sh
 ```
 
-`slurm/train_job.sh` contains settings for the University of Sheffield HPC
+`../../../Downloads/Construction_CLIP2/baseline/slurm/train_job.sh` contains settings for the University of Sheffield HPC
 (partitions, QoS, `module load`); change them for your cluster.
 
 ## Reference predictors
