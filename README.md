@@ -10,7 +10,18 @@ described in the paper:
 | [`text_processing`](text_processing/) | Computing intelligibility scores | Available |
 | [`baseline`](baseline/) | Baseline system | Available |
 
-Each folder has its own README with installation and usage instructions.
+Each folder has its own README with usage instructions.
+
+## Installation
+
+One `pyproject.toml` and `uv.lock` at the root hold two environments, which
+need different versions of numpy, pandas and torch and are never installed
+together. With [uv](https://docs.astral.sh/uv/) and Python 3.11–3.13:
+
+```bash
+uv sync --group dataset    # signal_processing/ and text_processing/
+uv sync --group baseline   # baseline/
+```
 
 ## Notes on the released dataset
 
@@ -20,9 +31,30 @@ Each folder has its own README with installation and usage instructions.
 
 ## Citation
 
-If you use this code, please cite it using the metadata in
-[`CITATION.cff`](../../Downloads/Construction_CLIP2/CITATION.cff), or use the "Cite this repository" button on
-GitHub. Each release is archived on Zenodo with its own DOI.
+The dataset and its construction are described in:
+
+> G. Roa-Dabike, T. J. Cox, M. A. Akeroyd, S. Bannister, B. Fazenda, J. Firth,
+> S. Graetzer, A. Greasley, R. R. Vos, W. M. Whitmer and J. P. Barker,
+> "Descriptor: The Second Cadenza Lyric Intelligibility Prediction Dataset
+> (CLIP2)," *IEEE Data Descriptions*, in press.
+
+```bibtex
+@article{roadabike_clip2,
+  author  = {Roa-Dabike, Gerardo and Cox, Trevor J. and Akeroyd, Michael A. and
+             Bannister, Scott and Fazenda, Bruno and Firth, Jennifer and
+             Graetzer, Simone and Greasley, Alinka and Vos, Rebecca R. and
+             Whitmer, William M. and Barker, Jon P.},
+  title   = {Descriptor: The Second Cadenza Lyric Intelligibility Prediction Dataset ({CLIP2})},
+  journal = {IEEE Data Descriptions},
+}
+```
+
+To cite this code, use the metadata in [`CITATION.cff`](CITATION.cff) or the
+"Cite this repository" button on GitHub. Each release is archived on Zenodo
+with its own DOI.
+
+This work was supported by the Engineering and Physical Sciences Research
+Council (EPSRC), grant EP/W019434/1.
 
 ## Licence
 

@@ -22,7 +22,7 @@ authors:
     orcid: "https://orcid.org/0000-0002-7182-9209"
   - family-names: "Bannister"
     given-names: "Scott"
-    affiliation: "University of Leeds"
+    affiliation: "University of Manchester"
     orcid: "https://orcid.org/0000-0003-4905-0511"
   - family-names: "Fazenda"
     given-names: "Bruno"
@@ -55,3 +55,31 @@ keywords:
   - dataset construction
   - hearing loss
   - music
+references:
+  - type: article
+    title: "Descriptor: The Second Cadenza Lyric Intelligibility Prediction Dataset (CLIP2)"
+    authors:
+      - family-names: "Roa-Dabike"
+        given-names: "Gerardo"
+      - family-names: "Cox"
+        given-names: "Trevor J."
+      - family-names: "Akeroyd"
+        given-names: "Michael A."
+      - family-names: "Bannister"
+        given-names: "Scott"
+      - family-names: "Fazenda"
+        given-names: "Bruno"
+      - family-names: "Firth"
+        given-names: "Jennifer"
+      - family-names: "Graetzer"
+        given-names: "Simone"
+      - family-names: "Greasley"
+        given-names: "Alinka"
+      - family-names: "Vos"
+        given-names: "Rebecca R."
+      - family-names: "Whitmer"
+        given-names: "William M."
+      - family-names: "Barker"
+        given-names: "Jon P."
+    journal: "IEEE Data Descriptions"
+    status: in-press
