@@ -1,0 +1,57 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata below."
+type: software
+title: "Scripts for the Construction of the CLIP2 Dataset"
+abstract: "Code for generating the CLIP2 dataset for the Cadenza Challenge."
+authors:
+  - family-names: "Roa Dabike"
+    given-names: "Gerardo"
+    affiliation: "University of Sheffield"
+    orcid: "https://orcid.org/0000-0001-7839-8061"
+  - family-names: "Cox"
+    given-names: "Trevor"
+    affiliation: "University of Salford"
+    orcid: "https://orcid.org/0000-0002-4075-7564"
+  - family-names: "Barker"
+    given-names: "Jon"
+    affiliation: "University of Sheffield"
+    orcid: "https://orcid.org/0000-0002-1684-5660"
+  - family-names: "Whitmer"
+    given-names: "William M"
+    affiliation: "University of Nottingham"
+    orcid: "https://orcid.org/0000-0001-8618-6851"
+  - family-names: "Vos"
+    given-names: "Rebecca"
+    affiliation: "University of Salford"
+    orcid: "https://orcid.org/0000-0002-2629-6271"
+  - family-names: "Greasley"
+    given-names: "Alinka"
+    affiliation: "University of Leeds"
+    orcid: "https://orcid.org/0000-0001-6262-2655"
+  - family-names: "Graetzer"
+    given-names: "Simone"
+    affiliation: "University of Salford"
+    orcid: "https://orcid.org/0000-0003-1446-5637"
+  - family-names: "Firth"
+    given-names: "Jennifer"
+    affiliation: "University of Nottingham"
+  - family-names: "Fazenda"
+    given-names: "Bruno"
+    affiliation: "University of Salford"
+    orcid: "https://orcid.org/0000-0002-3912-0582"
+  - family-names: "Bannister"
+    given-names: "Scott"
+    affiliation: "University of Leeds"
+    orcid: "https://orcid.org/0000-0003-4905-0511"
+  - family-names: "Akeroyd"
+    given-names: "Michael"
+    affiliation: "University of Nottingham"
+    orcid: "https://orcid.org/0000-0002-7182-9209"
+repository-code: "https://github.com/CadenzaProject/Construction_CLIP2"
+license: MIT
+keywords:
+  - Cadenza
+  - CLIP2
+  - dataset construction
+  - hearing loss
+  - music

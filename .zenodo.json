@@ -1,0 +1,90 @@
+{
+  "upload_type": "software",
+  "title": "Scripts for the Construction of the CLIP2 Dataset",
+  "description": "Code for generating the CLIP2 dataset for the Cadenza Challenge.",
+  "creators": [
+    {
+      "name": "Roa Dabike, Gerardo",
+      "affiliation": "University of Sheffield",
+      "orcid": "0000-0001-7839-8061"
+    },
+    {
+      "name": "Cox, Trevor",
+      "affiliation": "University of Salford",
+      "orcid": "0000-0002-4075-7564"
+    },
+    {
+      "name": "Barker, Jon",
+      "affiliation": "University of Sheffield",
+      "orcid": "0000-0002-1684-5660"
+    }
+  ],
+  "contributors": [
+    {
+      "name": "Roa Dabike, Gerardo",
+      "affiliation": "University of Sheffield",
+      "orcid": "0000-0001-7839-8061",
+      "type": "ContactPerson"
+    },
+    {
+      "name": "Whitmer, William M",
+      "affiliation": "University of Nottingham",
+      "orcid": "0000-0001-8618-6851",
+      "type": "DataCurator"
+    },
+    {
+      "name": "Vos, Rebecca",
+      "affiliation": "University of Salford",
+      "orcid": "0000-0002-2629-6271",
+      "type": "DataCurator"
+    },
+    {
+      "name": "Greasley, Alinka",
+      "affiliation": "University of Leeds",
+      "orcid": "0000-0001-6262-2655",
+      "type": "DataCurator"
+    },
+    {
+      "name": "Graetzer, Simone",
+      "affiliation": "University of Salford",
+      "orcid": "0000-0003-1446-5637",
+      "type": "DataCurator"
+    },
+    {
+      "name": "Firth, Jennifer",
+      "affiliation": "University of Nottingham",
+      "type": "DataCurator"
+    },
+    {
+      "name": "Fazenda, Bruno",
+      "affiliation": "University of Salford",
+      "orcid": "0000-0002-3912-0582",
+      "type": "DataCurator"
+    },
+    {
+      "name": "Bannister, Scott",
+      "affiliation": "University of Leeds",
+      "orcid": "0000-0003-4905-0511",
+      "type": "DataCurator"
+    },
+    {
+      "name": "Akeroyd, Michael",
+      "affiliation": "University of Nottingham",
+      "orcid": "0000-0002-7182-9209",
+      "type": "DataCurator"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "Cadenza",
+    "CLIP2",
+    "dataset construction",
+    "hearing loss",
+    "music"
+  ],
+  "communities": [
+    {
+      "identifier": "cadenzachallenge"
+    }
+  ]
+}
