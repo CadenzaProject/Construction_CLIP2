@@ -1,0 +1,122 @@
+[
+    {
+        "signal": "c657dc0bd1f822f8ff7104a1",
+        "fma": "117770",
+        "original_prompt": "do you know i am truly alone",
+        "prompt": "do you know i am truly alone",
+        "original_response": "I want to be alone",
+        "response": "i want too be alone",
+        "n_words": 7,
+        "words_correct": 1,
+        "correctness": 14.28571429,
+        "hearing_loss": "Moderate"
+    },
+    {
+        "signal": "5ab5a95be3c18dc173fdc18e",
+        "fma": "111390",
+        "original_prompt": "Don't ask me that we are partners",
+        "prompt": "do not ask me that we are partners",
+        "original_response": "#",
+        "response": "",
+        "n_words": 8,
+        "words_correct": 0,
+        "correctness": 0.0,
+        "hearing_loss": "Moderate"
+    },
+    {
+        "signal": "795996ed006725199e5efc0b",
+        "fma": "001791",
+        "original_prompt": "I had to walk before I made",
+        "prompt": "i had to walk before i made",
+        "original_response": "baby",
+        "response": "baby",
+        "n_words": 7,
+        "words_correct": 0,
+        "correctness": 0.0,
+        "hearing_loss": "Moderate"
+    },
+    {
+        "signal": "ff6946553173184eae036062",
+        "fma": "048241",
+        "original_prompt": "That's the way it's gonna be",
+        "prompt": "that is the way it is going to be",
+        "original_response": "You may can be",
+        "response": "you may can be",
+        "n_words": 9,
+        "words_correct": 1,
+        "correctness": 11.11111111,
+        "hearing_loss": "Mild"
+    },
+    {
+        "signal": "95e1416bf854594d6716ab25",
+        "fma": "012172",
+        "original_prompt": "what we have is sunday again",
+        "prompt": "what we have is sunday again",
+        "original_response": "#",
+        "response": "",
+        "n_words": 6,
+        "words_correct": 0,
+        "correctness": 0.0,
+        "hearing_loss": "Moderate"
+    },
+    {
+        "signal": "29dbd8d2300642cfd31b4604",
+        "fma": "059506",
+        "original_prompt": "but when i come around",
+        "prompt": "but when i come around",
+        "original_response": "But when I come around",
+        "response": "but when i come around",
+        "n_words": 5,
+        "words_correct": 5,
+        "correctness": 100.0,
+        "hearing_loss": "No Loss"
+    },
+    {
+        "signal": "1d887341bdf775c49d8a0c30",
+        "fma": "134197",
+        "original_prompt": "You can hold my hand",
+        "prompt": "you can hold my hand",
+        "original_response": "You can know my ass",
+        "response": "you can know my ass",
+        "n_words": 5,
+        "words_correct": 3,
+        "correctness": 60.0,
+        "hearing_loss": "No Loss"
+    },
+    {
+        "signal": "77dda6054a517033716f00ff",
+        "fma": "143280",
+        "original_prompt": "looking back at me it could be seven",
+        "prompt": "looking back at me it could be seven",
+        "original_response": "#",
+        "response": "",
+        "n_words": 8,
+        "words_correct": 0,
+        "correctness": 0.0,
+        "hearing_loss": "Mild"
+    },
+    {
+        "signal": "8e4cfa2df03c1076ff189821",
+        "fma": "001791",
+        "original_prompt": "I had to cry on someone else",
+        "prompt": "i had to cry on someone else",
+        "original_response": "#",
+        "response": "",
+        "n_words": 7,
+        "words_correct": 0,
+        "correctness": 0.0,
+        "hearing_loss": "Moderate"
+    },
+    {
+        "signal": "51846fccdf380d6f09a9699e",
+        "fma": "005091",
+        "original_prompt": "honey will lift you into paradise",
+        "prompt": "honey will lift you into paradise",
+        "original_response": "#",
+        "response": "",
+        "n_words": 6,
+        "words_correct": 0,
+        "correctness": 0.0,
+        "hearing_loss": "Mild"
+    }
+]
