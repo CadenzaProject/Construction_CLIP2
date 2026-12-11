@@ -457,7 +457,7 @@ dataset = [
     { name = "omegaconf", specifier = "==2.3.0" },
     { name = "pandas", specifier = "==3.0.1" },
     { name = "phonetisaurus", marker = "sys_platform == 'linux'", specifier = "==0.3.0" },
-    { name = "pyclarity", specifier = "==0.8.0" },
+    { name = "pyclarity", specifier = "==0.9.0" },
     { name = "pytorch-lightning", specifier = "==2.6.1" },
     { name = "scikit-learn", specifier = "==1.8.0" },
     { name = "scipy", specifier = "==1.17.1" },
@@ -2055,7 +2055,7 @@ wheels = [
 
 [[package]]
 name = "pyclarity"
-version = "0.8.0"
+version = "0.9.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "audioread" },
@@ -2086,9 +2086,9 @@ dependencies = [
     { name = "tqdm" },
     { name = "typing-extensions" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/3f/06/60ad51b249a4fbb68b2a409d3fa558c2b70d46749d46cad4c3933333e1c8/pyclarity-0.8.0.tar.gz", hash = "sha256:a854e0eb87be1bb2f2934098bce705d6dd59071db38dba589ea5cf69385f9f62", size = 69428444, upload-time = "2025-09-04T15:06:30.137Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/3f/06/60ad51b249a4fbb68b2a409d3fa558c2b70d46749d46cad4c3933333e1c8/pyclarity-0.9.0.tar.gz", hash = "sha256:a854e0eb87be1bb2f2934098bce705d6dd59071db38dba589ea5cf69385f9f62", size = 69428444, upload-time = "2025-09-04T15:06:30.137Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/19/a9/20933205c997ef4c65b9779b81853fddd9f8ea10d5948421ba1f7f2731b3/pyclarity-0.8.0-py3-none-any.whl", hash = "sha256:599a118813a8830e18ec85d1944530bba6a0316d3c364dae5e2f3ade1b42a7a7", size = 1550713, upload-time = "2025-09-04T15:06:27.938Z" },
+    { url = "https://files.pythonhosted.org/packages/19/a9/20933205c997ef4c65b9779b81853fddd9f8ea10d5948421ba1f7f2731b3/pyclarity-0.9.0-py3-none-any.whl", hash = "sha256:599a118813a8830e18ec85d1944530bba6a0316d3c364dae5e2f3ade1b42a7a7", size = 1550713, upload-time = "2025-09-04T15:06:27.938Z" },
 ]
 
 [[package]]
