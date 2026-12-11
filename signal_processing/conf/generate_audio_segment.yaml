@@ -1,0 +1,37 @@
+# Step 7: render the audio for every scene
+defaults:
+  - paths
+  - _self_
+
+path:
+  output_dir: ${root_path}/prolific
+  tracks_path: ${root_path}/generated_music/AUDIO
+  groups_path: ${path.output_dir}/groups
+  metadata_path: metadata
+  wav_dir: wav
+  beep_path: data/beep-1.0
+
+  rir: ${root_path}/external/SONICOM                # SONICOM HRTF database
+  hoa: ${root_path}/external/Motus/SH_RIRS          # MOTUS spherical-harmonic RIRs
+  noise: ${root_path}/cadenza_data/audio            # noise_file paths in the scenes are relative to this
+  hrir_data: ${root_path}/cadenza_data/metadata/hrir_data.json
+
+audio:
+  sample_rate: 44100
+  channels: 2
+  target_spl: 75.0
+  reference_spl_hl: 120.0
+  reference_spl_output: 100.0
+  fade_in_duration: 50    # milliseconds
+  fade_out_duration: 50   # milliseconds
+
+subset:
+  run_subset: false
+  group_start: 385
+  group_end: 388
+
+only_metadata: false
+
+hydra:
+  run:
+    dir: "logs"

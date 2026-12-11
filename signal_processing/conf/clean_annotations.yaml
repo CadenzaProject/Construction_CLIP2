@@ -1,0 +1,25 @@
+# Step 3: clean the annotated segments
+defaults:
+  - paths
+  - _self_
+
+path:
+  output_dir: ${root_path}/challenge_music/annotations
+  annotations_input: ${path.output_dir}/simplified_annotations
+  annotations_output: ${path.output_dir}/simplified_annotations
+  annotation_file: clip2_annotations.json
+  beep_path: data/beep-1.0
+
+# Valid segment parameters
+min_words: 1             # Minimum number of words in a phrase to be considered
+max_words: 10            # Maximum number of words in a phrase to be considered
+min_words_no_join: 5     # Phrases with fewer words can be joined; a join can't exceed max_words
+max_separation: 1.0      # Maximum gap (s) between consecutive phrases to join them
+max_word_repetition: 2   # Maximum number of times a word can be repeated in a phrase
+labels_to_keep:
+  - Corrected
+labels_to_exclude:
+
+hydra:
+  run:
+    dir: "logs"

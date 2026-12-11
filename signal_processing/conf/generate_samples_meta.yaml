@@ -1,0 +1,29 @@
+# Step 5: build one scene per segment and hearing-loss condition
+defaults:
+  - paths
+  - _self_
+
+path:
+  output_dir: ${root_path}/challenge_music/annotations
+  cadenza_data: ${root_path}/cadenza_data
+  annotation_file: simplified_annotations
+  audiograms: data/audiograms
+  metadata_path: ${path.cadenza_data}/metadata
+  audio_path: ${path.cadenza_data}/audio
+  scenes_file: ${root_path}/prolific
+
+set:
+  - train
+  - valid
+  - eval
+
+loss_target:
+  - Mild
+  - Moderate
+
+noise_range:        # SNR range in dB
+  - 5
+  - 15
+
+samples_per_severity: 1
+random_seed: 2024

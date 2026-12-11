@@ -1,0 +1,22 @@
+# Step 6: arrange scenes into listening-test groups
+defaults:
+  - paths
+  - _self_
+
+path:
+  output_dir: ${root_path}/prolific
+  train_scenes_file: scenes_to_prolific.train.json
+  valid_scenes_file: scenes_to_prolific.valid.json
+  eval_scenes_file: scenes_to_prolific.eval.json
+  metadata_path: groups
+
+random_seed: 42
+
+num_groups: 500
+tracks_per_group: 100
+
+phrase_exclude:
+phrase_include:
+
+start_group_id: 1
+first_track: 0
